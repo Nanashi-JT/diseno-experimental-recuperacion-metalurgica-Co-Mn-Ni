@@ -83,8 +83,8 @@ Cada notebook incluye | Each notebook includes:
 | Mineral | R² del modelo | Óptimo: RPM | Óptimo: Aire [L/min] | Óptimo: Tiempo [min] |
 |---------|:------------:|:-----------:|:-------------------:|:--------------------:|
 | Cobalto (Co) | 0.9815 | 1100 | 2 | 2 |
-| Manganeso (Mn) | — * | — | — | — |
-| Níquel (Ni) | — * | — | — | — |
+| Manganeso (Mn) | 0.9444 | 1100 | 2 | 2 |
+| Níquel (Ni) | 0.9527 | 1100 | 2 | 2 |
 
 *\* Ejecutar el notebook para obtener los resultados de cada mineral.*
 
