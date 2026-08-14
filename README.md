@@ -80,13 +80,15 @@ Cada notebook incluye | Each notebook includes:
 
 ## Resultados Destacados | Key Results
 
-| Mineral | R² del modelo | Óptimo: RPM | Óptimo: Aire [L/min] | Óptimo: Tiempo [min] |
-|---------|:------------:|:-----------:|:-------------------:|:--------------------:|
-| Cobalto (Co) | 0.9815 | 1100 | 2 | 2 |
-| Manganeso (Mn) | 0.9444 | 1100 | 2 | 2 |
-| Níquel (Ni) | 0.9527 | 1100 | 2 | 2 |
+| Mineral | R² del modelo | Óptimo: RPM | Óptimo: Aire [L/min] | Óptimo: Tiempo [min] | Recuperación óptima predicha [%] |
+|---------|:------------:|:-----------:|:-------------------:|:--------------------:|:---------------------------------:|
+| Cobalto (Co) | 0.9815 | 1100 | 2 | 2 | — |
+| Manganeso (Mn) | 0.9527 | 1100 | 2 | 2 | 85.46 |
+| Níquel (Ni) | 0.9444 | 1100 | 2 | 2 | 82.71 |
 
-*\* Ejecutar el notebook para obtener los resultados de cada mineral.*
+**ES** — En los tres minerales, la recuperación óptima predicha se ubica en el nivel bajo de las tres variables (RPM 1100, aire 2 L/min, tiempo 2 min), coincidiendo con el mayor valor experimental observado (Experimento 1) y confirmando la validez del modelo. En manganeso y níquel el ajuste es lineal; en níquel se detectó curvatura apreciable en el análisis de puntos centrales, indicando posible no linealidad en la superficie de respuesta fuera de la región estudiada.
+
+**EN** — For all three minerals, the predicted optimum lies at the low level of the three variables (RPM 1100, air 2 L/min, time 2 min), matching the highest observed experimental value (Run 1) and confirming model validity. Manganese and cobalt fit a linear model well; nickel showed appreciable curvature in the center-point analysis, suggesting possible non-linearity in the response surface outside the studied region.
 
 ---
 
@@ -94,8 +96,8 @@ Cada notebook incluye | Each notebook includes:
 
 ```bash
 # Clonar el repositorio | Clone the repository
-git clone https://github.com/Nanashi-JT/NOMBRE_REPO.git
-cd NOMBRE_REPO
+git clone https://github.com/Nanashi-JT/diseno-experimental-recuperacion-metalurgica-Co-Mn-Ni.git
+cd diseno-experimental-recuperacion-metalurgica-Co-Mn-Ni
 
 # Instalar dependencias | Install dependencies
 pip install numpy pandas matplotlib scipy
@@ -108,10 +110,10 @@ jupyter notebook
 
 ## Autor | Author
 
-Desarrollado como parte de un proyecto de investigación en procesamiento de minerales  
-y análisis de datos aplicado a la minería sustentable.
+**José Tomás Briones Gómez** — Ingeniero en Minas (Universidad de Santiago de Chile), en transición hacia análisis de datos y ciencia de datos aplicados a la industria minera.
 
-*Developed as part of a research project in mineral processing  
-and data analysis applied to sustainable mining.*
+Este trabajo está vinculado a la publicación: Cortés et al. (2026). *Sustainability*, 18(7), 3613. DOI: [10.3390/su18073613](https://doi.org/10.3390/su18073613)
+
+[LinkedIn](https://www.linkedin.com/in/jos%C3%A9-tom%C3%A1s-briones-g%C3%B3mez-74657414a) · [GitHub](https://github.com/Nanashi-JT)
 
 ---
